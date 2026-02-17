@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Hub - Created by Kartik Chauhan</title>
+
+<style>
+
+body{
+margin:0;
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+font-family:Arial;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+
+/* HUB */
+
+.hub{
+
+position:relative;
+width:320px;
+height:320px;
+
+}
+
+
+/* CENTER */
+
+.center{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:140px;
+height:140px;
+background:#00c6ff;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+cursor:pointer;
+font-weight:bold;
+z-index:10;
+
+}
+
+
+/* ORBIT CONTAINER */
+
+.orbit{
+
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+display:none;
+
+}
+
+
+/* COMMON ICON STYLE */
+
+.icon{
+
+position:absolute;
+width:110px;
+padding:10px;
+background:#203a43;
+border-radius:20px;
+text-align:center;
+cursor:pointer;
+
+}
+
+
+/* PERFECT FIXED POSITIONS */
+
+.skill{
+
+top:0;
+left:50%;
+transform:translate(-50%,0);
+
+}
+
+
+.dispatch{
+
+top:50%;
+right:0;
+transform:translate(0,-50%);
+
+}
+
+
+.stock{
+
+bottom:0;
+left:50%;
+transform:translate(-50%,0);
+
+}
+
+
+.site{
+
+top:50%;
+left:0;
+transform:translate(0,-50%);
+
+}
+
+
+
+/* ROTATING WRAPPER */
+
+.rotate{
+
+width:100%;
+height:100%;
+position:absolute;
+animation:spin 10s linear infinite;
+
+}
+
+
+@keyframes spin{
+
+0%{ transform:rotate(0deg); }
+
+100%{ transform:rotate(360deg); }
+
+}
+
+
+/* KEEP ICON STRAIGHT */
+
+.rotate .icon{
+
+animation:antiSpin 10s linear infinite;
+
+}
+
+
+@keyframes antiSpin{
+
+0%{ transform:rotate(0deg); }
+
+100%{ transform:rotate(-360deg); }
+
+}
+
+
+
+/* FOOTER */
+
+.footer{
+
+position:absolute;
+bottom:10px;
+width:100%;
+text-align:center;
+font-size:14px;
+
+}
+
+.footer span{
+
+color:#00c6ff;
+
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+
+<div class="hub">
+
+
+<div class="center" onclick="toggleOrbit()">
+
+Project Hub
+
+</div>
+
+
+
+<div class="orbit" id="orbit">
+
+
+<div class="rotate">
+
+
+<div class="icon skill"
+onclick="openLink('https://photos.app.goo.gl/v6QcQZu7nKQq7ehZ6')">
+
+Skill Matrix
+
+</div>
+
+
+
+<div class="icon dispatch"
+onclick="openLink('https://photos.app.goo.gl/v6QcQZu7nKQq7ehZ6')">
+
+Dispatch
+
+</div>
+
+
+
+<div class="icon stock"
+onclick="openLink('https://photos.app.goo.gl/v6QcQZu7nKQq7ehZ6')">
+
+Stock Fit
+
+</div>
+
+
+
+<div class="icon site"
+onclick="openLink('https://photos.app.goo.gl/v6QcQZu7nKQq7ehZ6')">
+
+Site Track
+
+</div>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="footer">
+
+Created by <span>Kartik Chauhan</span>
+
+</div>
+
+
+
+<script>
+
+
+var orbit=document.getElementById("orbit");
+
+var visible=false;
+
+
+function toggleOrbit(){
+
+visible=!visible;
+
+orbit.style.display=visible?"block":"none";
+
+}
+
+
+function openLink(link){
+
+window.open(link);
+
+}
+
+
+</script>
+
+
+
+</body>
+</html>
